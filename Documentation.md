@@ -46,7 +46,7 @@ maze = RMG.generate()             # Now, maze is 50 * 50 random cells
 ```
 50 × 50 random maze from ***TurtleInTheMaze*** project:
 
-![sample output](rand50by50maze.png)
+![sample output](Imgs/rand50by50maze.png)
 <div class="page"/>
 
 ### 2.2 - Index
