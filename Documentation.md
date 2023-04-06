@@ -575,6 +575,7 @@ For $W × H$ maze: Time Complexity: $O(N^3)$ and Space Complexity: $O(N^2)$ wher
   * https://youtu.be/4OQeCuLYj-4
 * *If you'r interested in creating Python modules with C++ you can see*:
   * https://learn.microsoft.com/en-us/visualstudio/python/working-with-c-cpp-python-in-visual-studio
+  * https://packaging.python.org/en/latest/tutorials/packaging-projects/
 ### 5.2 - Used Tools And Softwares
 * [Visual Studio Code](https://code.visualstudio.com/)
 * [Visual Studio Community 2019](https://apps.microsoft.com/store/detail/visual-studio-community-2019/XP8CDJNZKFM06W)
