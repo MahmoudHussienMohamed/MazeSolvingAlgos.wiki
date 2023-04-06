@@ -46,7 +46,7 @@ maze = RMG.generate()             # Now, maze is 50 * 50 random cells
 ```
 50 × 50 random maze from ***TurtleInTheMaze*** project:
 
-![sample output](Imgs/rand50by50maze.png)
+![sample output](https://github.com/MahmoudHussienMohamed/MazeSolvingAlgos/blob/main/Imgs/rand50by50maze.png)
 <div class="page"/>
 
 ### 2.2 - Index
@@ -117,7 +117,7 @@ Function generate():
 ```
 Here's 10 by 10 random generated maze sample (*Actually, it's **12 * 12** for 4 borders but maze itself is 10 * 10*):
 
-![](rand10by10maze.png)
+![](https://github.com/MahmoudHussienMohamed/MazeSolvingAlgos/blob/main/Imgs/rand10by10maze.png)
 <div class="page"/>
 
 ### 3.2 - *G*raph *T*raversal *A*lgorithms (*GTA*s)
@@ -196,15 +196,15 @@ But the differences are huge a bit:
   
   For previous random generated maze:
 
-  ![](UnWeightedGraph.gif)
+  ![](https://github.com/MahmoudHussienMohamed/MazeSolvingAlgos/blob/main/Imgs/UnWeightedGraph.gif)
 
 #### 3.2.2 - `WeightedGraph`
 * First, we need to track latest node in each row and column and reset them if we found a wall because we don't want to connect cells that is blocked from each others by walls (it would be mess).
 * We need to determine which cells to take or leave, but how? if cell is inside a **vertical** or **horizontal** tunnel (i.e. have just two vertical or two horizontal neighbors) it's useless cell because it's not decisional it's just transitional from one node to another and has no impact if eleminated.
 * After filtering cells, the chosen cells is tokenized as `WeightedNode` and two nodes at same row without a wall blocking them from each others are connected with `Edge` with `weight` = `ManhattanDistance` between them and same for two neighbors Nodes in columns.
  
-  ![](UnwightedToWeighted-vertical.gif) 
-  ![](UnwightedToWeighted-horizontal.gif)
+  ![](https://github.com/MahmoudHussienMohamed/MazeSolvingAlgos/blob/main/Imgs/UnwightedToWeighted-vertical.gif) 
+  ![](https://github.com/MahmoudHussienMohamed/MazeSolvingAlgos/blob/main/Imgs/UnwightedToWeighted-horizontal.gif)
   ``` C++
   Class Edge:
       node   = null
@@ -254,7 +254,7 @@ But the differences are huge a bit:
 
   For same maze:
 
-  ![](WeightedGraph.gif)
+  ![](https://github.com/MahmoudHussienMohamed/MazeSolvingAlgos/blob/main/Imgs/WeightedGraph.gif)
 #### 3.2.3 - Solving Classes Common Logic
 ***GTA*** constructor's mission is done After converting 2D grid maze to `Graph`. Solution phase is specific for each algorithm, but have some similarities:
 - Generic `solve()` method calls the actual solving method for each algorithm.
