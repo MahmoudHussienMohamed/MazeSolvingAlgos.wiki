@@ -573,6 +573,8 @@ For $W × H$ maze: Time Complexity: $O(N^3)$ and Space Complexity: $O(N^2)$ wher
 * *Floyd–Warshall*:
   * https://en.wikipedia.org/wiki/Floyd%E2%80%93Warshall_algorithm
   * https://youtu.be/4OQeCuLYj-4
+* *Maze Generation using recursive backtracking*: 
+  * https://weblog.jamisbuck.org/2010/12/27/maze-generation-recursive-backtracking.html
 * *If you'r interested in creating Python modules with C++ you can see*:
   * https://learn.microsoft.com/en-us/visualstudio/python/working-with-c-cpp-python-in-visual-studio
   * https://packaging.python.org/en/latest/tutorials/packaging-projects/
