@@ -1,5 +1,5 @@
 # MazeSolvingAlgos Documentation
-***MazeSolvingAlgos*** is a Python module written in C++ for generating and solving rectangular Mazes with **Graph Traversal Algorithms**. This Module is a part of **TurtleInTheMaze** Project (you can find it [here](https://github.com/MahmoudHussienMohamed/TurtleInTheMaze)) so it's especially created for ***2D grids***. I did my best to document this module So, I hope it's clearly demonstrated and well organized.
+***MazeSolvingAlgos*** is a Python module written in C++ for generating and solving rectangular Mazes with **Graph Traversal Algorithms**. This Module is a part of **TurtleInTheMaze** Project (you can find it [here](https://github.com/MahmoudHussienMohamed/TurtleInTheMaze)) so it's especially created for ***2D grids***. I did my best to document this module So, I hope it's clearly demonstrated and well organized. This doc is for **MazeSolvingAlgos** *v1.7.0*.
 ## Documentation content:
 * 1 - [What's the content of this module](#1---content-of-module)?
     - 1.1 Helper Classes.
