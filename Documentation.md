@@ -573,7 +573,7 @@ Function reconstructPathIfValid(FWObj, dist, next):
 To solve $W × H$ maze with ***Floyd-Warshall***: Time Complexity: $O(N^3)$ and Space Complexity: $O(N^2)$ where $N ≤ W × H$, $N$ is nodes number, $E$ is edges number and $0 ≤ E ≤ 4$.
 
 ### 4.7 - Bidirectional Search
-***BDS*** (*from its name*) runs two simultaneous searches; one forward from `source` to `destination` node and the other backword from `destination` to `source` node, solution is found when both searches meets. ***BDS*** can be implemented with any ***GTA*** such as ***A**** or ***DFS*** but I chose ***BFS*** to keep things as simple as I could.
+***BDS*** (*from its name*) runs two simultaneous searches; one forward from `source` to `destination` node and the other backward from `destination` to `source` node, solution is found when both searches meets. ***BDS*** can be implemented with any ***GTA*** such as ***A**** or ***DFS*** but I chose ***BFS*** to keep things as simple as I could.
 
 First, we need an enum class (*flags*) `VisitType` to represent node status if it's not visited at all, visited from the forward search (which starts from `source` node), or visited from the backward search (which starts from `destination` node):
 ``` Python
